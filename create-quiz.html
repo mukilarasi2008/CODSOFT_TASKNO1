@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="checkLogin()">
+
+<div class="container">
+
+    <h1>Create a Quiz</h1>
+
+    <!-- Quiz Title -->
+    <input type="text" id="quizTitle" placeholder="Enter Quiz Title">
+    <br><br>
+
+    <!-- Question -->
+    <input type="text" id="question" placeholder="Enter Question">
+    <br><br>
+
+    <!-- Options -->
+    <input type="text" id="optionA" placeholder="Option A">
+    <br><br>
+
+    <input type="text" id="optionB" placeholder="Option B">
+    <br><br>
+
+    <input type="text" id="optionC" placeholder="Option C">
+    <br><br>
+
+    <input type="text" id="optionD" placeholder="Option D">
+    <br><br>
+
+    <!-- Correct Answer -->
+    <input type="text" id="correctAnswer" placeholder="Correct Answer (A/B/C/D)">
+    <br><br>
+
+    <!-- Buttons -->
+    <button onclick="addQuestion()">
+        Add Question
+    </button>
+
+    <button onclick="saveQuiz()">
+        Save Quiz
+    </button>
+
+    
+    
+
+    <a href="index.html">
+        <button>
+            Back to Home
+        </button>
+    </a>
+
+    <br><br>
+
+    <button onclick="clearQuizzes()">
+        Delete All Quizzes
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

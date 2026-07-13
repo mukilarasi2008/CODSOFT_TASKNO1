@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quiz Maker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="checkLogin(); showUsername();">
+
+<div class="container">
+
+    <h1>Welcome to Online Quiz Maker</h1>
+
+    <h2 id="welcomeUser"></h2>
+
+    <p>Create quizzes, take quizzes, and check your score.</p>
+
+    <a href="create-quiz.html">
+        <button>Create Quiz</button>
+    </a>
+
+    <a href="quiz-list.html">
+        <button>Browse Quizzes</button>
+    </a>
+
+    <br><br>
+
+    <button onclick="logout()">
+        Logout
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

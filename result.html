@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Result</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="checkLogin(); showResult();">
+
+<div class="container">
+
+    <h1>Quiz Completed!</h1>
+
+    <!-- ADD THIS -->
+    <h2 id="resultQuizTitle"></h2>
+
+    <h2>Your Score</h2>
+
+    <h3 id="score"></h3>
+
+    <div id="percentage"></div>
+    
+<a href="answers.html">
+    <button>View Answers</button>
+</a>
+
+<br><br>
+
+    <a href="take-quiz.html">
+        <button>Take Quiz Again</button>
+    </a>
+
+    <a href="index.html">
+        <button>Back to Home</button>
+    </a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

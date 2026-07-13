@@ -1,0 +1,275 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    min-height:100vh;
+    background-size: 300% 300%;
+    animation:gradientMove 12s ease infinite;
+    overflow-x:hidden;
+    position:relative;
+}
+
+.container{
+    position:relative;
+    z-index:10;
+    width:90%;
+    max-width:800px;
+    margin:40px auto;
+    background:rgba(255,255,255,0.18);
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,0.3);
+    border-radius:20px;
+    padding:35px;
+    text-align:center;
+    box-shadow:0 10px 35px rgba(0,0,0,0.25);
+    animation:fadeIn 1s ease;
+}
+
+h1{
+    color:black;
+    font-size:38px;
+    margin-bottom:15px;
+    text-shadow: 0 0 20px rgba(255,255,255,0.7);
+}
+
+h2{
+    color:black;
+}
+
+h3{
+    color:black;
+}
+
+p{
+    color:black;
+    font-size:18px;
+}
+
+input{
+    width:90%;
+    max-width:500px;
+    padding:14px;
+    margin:10px 0;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    font-size:16px;
+    background:rgba(255,255,255,0.9);
+    box-sizing:border-box;
+}
+
+button{
+    padding:14px 28px;
+    margin:10px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(90deg,#007BFF,#00C6FF);
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-5px) scale(1.03);
+
+    box-shadow:0 0 25px rgba(255,255,255,0.5);
+}
+
+.quiz-card{
+    background:rgba(255,255,255,0.18);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border-radius:15px;
+    padding:25px;
+    margin:25px auto;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+    text-align:left;
+}
+
+.quiz-card h3{
+    text-align:center;
+    margin-bottom:20px;
+    color:black;
+}
+
+.option-card{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    background:rgba(255,255,255,0.25);
+    border:1px solid rgba(255,255,255,0.4);
+    border-radius:12px;
+    padding:15px;
+    margin:12px 0;
+    cursor:pointer;
+    transition:0.3s;
+    color:black;
+}
+
+.option-card:hover{
+    background:rgba(255,255,255,0.4);
+    transform:scale(1.02);
+}
+
+.option-card input[type="radio"]{
+    width:auto;
+    margin:0;
+}
+
+.option-card span{
+    font-size:18px;
+    color:black;
+}
+
+#score{
+    font-size:34px;
+    color:white;
+    font-weight:bold;
+}
+
+#percentage{
+    font-size:24px;
+    color:#ffe600;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+#answers{
+    text-align:left;
+    color:white;
+}
+
+a{
+    text-decoration:none;
+}
+
+hr{
+    border:1px solid rgba(255,255,255,0.3);
+}
+
+@media(max-width:768px){
+
+    .container{
+        width:95%;
+        padding:20px;
+    }
+
+    h1{
+        font-size:30px;
+    }
+
+    input{
+        width:100%;
+    }
+
+    button{
+        width:100%;
+        margin:8px 0;
+    }
+
+    .option-card span{
+        font-size:16px;
+    }
+
+}
+@keyframes gradientMove{
+    0%{
+        background-position:0% 50%;
+    }
+    50%{
+        background-position:100% 50%;
+    }
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes float1{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(40px);
+    }
+    100%{
+        transform:translateY(0);
+    }
+}
+
+@keyframes float2{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-40px);
+    }
+    100%{
+        transform:translateY(0);
+    }
+}
+.button-group{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+body::before{
+    content:"";
+    position:fixed;
+    width:300px;
+    height:300px;
+    background:rgba(255,255,255,0.2);
+    border-radius:50%;
+    top:-80px;
+    left:-80px;
+    filter:blur(60px);
+    animation:float1 8s ease-in-out infinite;
+    z-index:-1;
+}
+
+body::after{
+    content:"";
+    position:fixed;
+    width:350px;
+    height:350px;
+    background:rgba(255,255,255,0.15);
+    border-radius:50%;
+    bottom:-120px;
+    right:-100px;
+    filter:blur(70px);
+    animation:float2 10s ease-in-out infinite;
+    z-index:-1;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"]{
+
+    width:90%;
+    max-width:450px;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    outline:none;
+
+    margin-bottom:10px;
+}
